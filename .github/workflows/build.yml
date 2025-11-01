@@ -47,7 +47,7 @@ jobs:
         run: cd widget/ && npm install npm
 
       - name: Build package
-        run: lake build ProofWidgets
+        run: lake build MermaidViewerLean4
 
       - name: Create GitHub release for tag (Ubuntu)
         if: github.ref_type == 'tag' && matrix.os == 'ubuntu-latest'
