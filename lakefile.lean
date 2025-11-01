@@ -6,7 +6,7 @@ package MermaidViewerLean4 where
   buildArchive? := "MermaidViewerLean4.tar.gz"
   releaseRepo := "https://github.com/shinamon610/MermaidViewerLean4"
 
-require "leanprover-community" / "batteries" @ git "v4.23.0"
+require "leanprover-community" / "batteries" @ git "v4.24.0"
 
 def widgetDir : FilePath := "widget"
 
@@ -96,7 +96,7 @@ target widgetJsAllDev pkg : Unit :=
   widgetJsAllTarget pkg (isDev := true)
 
 require proofwidgets from git
-  "https://github.com/leanprover-community/ProofWidgets4" @ "v0.0.72"
+  "https://github.com/leanprover-community/ProofWidgets4" @ "v0.0.75"
 
 @[default_target]
 lean_lib MermaidViewerLean4 where
