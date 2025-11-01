@@ -1,2 +1,7 @@
+.envrc
 /.lake
-.direnv
+# JavaScript build artefacts.
+/widget/dist
+/widget/node_modules
+/widget/*.log.json
+.direnv/
