@@ -1,7 +1,7 @@
 import Lake
 open Lake DSL System
 
-package proofwidgets where
+package MermaidViewerLean4 where
   preferReleaseBuild := true
   buildArchive? := "MermaidViewerLean4.tar.gz"
   releaseRepo := "https://github.com/shinamon610/MermaidViewerLean4"
@@ -94,6 +94,9 @@ target widgetJsAll pkg : Unit :=
 
 target widgetJsAllDev pkg : Unit :=
   widgetJsAllTarget pkg (isDev := true)
+
+require proofwidgets from git
+  "https://github.com/leanprover-community/ProofWidgets4" @ "v0.0.72"
 
 @[default_target]
 lean_lib MermaidViewerLean4 where
