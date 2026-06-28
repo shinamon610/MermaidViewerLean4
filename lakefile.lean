@@ -94,7 +94,7 @@ target widgetJsAllDev pkg : Unit :=
   widgetJsAllTarget pkg (isDev := true)
 
 require proofwidgets from git
-  "https://github.com/leanprover-community/ProofWidgets4" @ "v0.0.95+lean-v4.29.1"
+  "https://github.com/leanprover-community/ProofWidgets4" @ "v0.0.102"
 
 @[default_target]
 lean_lib MermaidViewerLean4 where
